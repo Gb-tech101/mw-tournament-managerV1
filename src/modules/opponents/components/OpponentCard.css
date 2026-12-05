@@ -1,0 +1,294 @@
+
+.opponent-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.opponent-card:hover {
+  border-color: rgba(44, 180, 210, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.opponent-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.opponent-card-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.opponent-card-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(44, 180, 210, 0.25);
+  border-radius: 12px;
+  background: rgba(44, 180, 210, 0.12);
+  color: #62d8f0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.opponent-card-name {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.opponent-card-name h3 {
+  margin: 0;
+  color: #f1f5fb;
+  font-size: 15px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.opponent-card-name span {
+  color: #99a9bc;
+  font-size: 11px;
+}
+
+.opponent-card-status {
+  flex-shrink: 0;
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.opponent-card-status-active {
+  background: rgba(40, 190, 125, 0.12);
+  color: #68e5aa;
+}
+
+.opponent-card-status-inactive {
+  background: rgba(150, 160, 175, 0.12);
+  color: #a5b0c0;
+}
+
+.opponent-card-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.opponent-card-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.opponent-card-field span,
+.opponent-card-notes span {
+  color: #8d9eb4;
+  font-size: 11px;
+}
+
+.opponent-card-field strong {
+  color: #e5edf7;
+  font-size: 12px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.opponent-card-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.opponent-card-notes p {
+  margin: 0;
+  color: #c3cfdd;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.opponent-card-created {
+  margin-top: auto;
+  color: #7f90a6;
+  font-size: 10px;
+}
+
+.opponent-card-actions {
+  display: flex;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.opponent-card-edit,
+.opponent-card-delete {
+  flex: 1;
+  min-height: 37px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.opponent-card-edit {
+  border: 1px solid rgba(44, 180, 210, 0.35);
+  background: rgba(44, 180, 210, 0.1);
+  color: #67d9ef;
+}
+
+.opponent-card-edit:hover {
+  background: rgba(44, 180, 210, 0.2);
+}
+
+.opponent-card-delete {
+  border: 1px solid rgba(240, 90, 105, 0.25);
+  background: rgba(240, 90, 105, 0.07);
+  color: #f2a0aa;
+}
+
+.opponent-card-delete:hover {
+  background: rgba(240, 90, 105, 0.16);
+}
+
+.opponent-card-edit:focus-visible,
+.opponent-card-delete:focus-visible {
+  outline: 2px solid #43d8f5;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .opponent-card {
+    padding: 16px;
+  }
+
+  .opponent-card-header {
+    flex-wrap: wrap;
+  }
+
+  .opponent-card-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Estadísticas de enfrentamientos */
+
+.opponent-card-stats {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid rgba(100, 150, 200, 0.2);
+  border-radius: 12px;
+  background: rgba(100, 150, 200, 0.05);
+}
+
+.opponent-card-stats h4 {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #dce8f5;
+}
+
+.opponent-card-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.opponent-card-stats-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.opponent-card-stats-grid span {
+  color: #a8b8ca;
+  font-size: 12px;
+}
+
+.opponent-card-stats-grid strong {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.opponent-card-winrate {
+  margin-top: 16px;
+}
+
+.opponent-card-winrate-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  color: #cbd6e4;
+  font-size: 12px;
+}
+
+.opponent-card-progress {
+  width: 100%;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.opponent-card-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #16a085,
+    #2ecc71
+  );
+  transition: width 0.3s ease;
+}
+
+.opponent-card-pending {
+  margin: 12px 0 0;
+  color: #a8b8ca;
+  font-size: 12px;
+}
+
+/* Botón para consultar historial */
+
+.opponent-card-history-button {
+  padding: 10px 14px;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  border-radius: 8px;
+  background: rgba(59, 130, 246, 0.12);
+  color: #93c5fd;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.opponent-card-history-button:hover {
+  background: rgba(59, 130, 246, 0.22);
+}

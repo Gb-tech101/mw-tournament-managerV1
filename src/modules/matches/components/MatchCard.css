@@ -1,0 +1,214 @@
+
+/* =========================================
+   MW TOURNAMENT MANAGER V1
+   MATCH CARD
+========================================= */
+
+.match-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 22px;
+  background: #111f30;
+  border: 1px solid #263a50;
+  border-radius: 14px;
+  color: #eaf2fc;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.match-card:hover {
+  border-color: #3988bc;
+  transform: translateY(-2px);
+}
+
+.match-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.match-card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.match-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background: #1c354b;
+  border-radius: 10px;
+  color: #70c6f2;
+  font-size: 23px;
+}
+
+.match-card-heading {
+  min-width: 0;
+}
+
+.match-card-heading h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.match-card-heading p {
+  margin: 0;
+  color: #91a9bf;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.match-status {
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.match-status-waiting {
+  color: #b6c5d8;
+  background: #303b4b;
+}
+
+.match-status-scheduling {
+  color: #f7cb73;
+  background: #463821;
+}
+
+.match-status-scheduled {
+  color: #72e1a6;
+  background: #193e35;
+}
+
+.match-card-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 15px;
+  background: #0b1726;
+  border-radius: 9px;
+}
+
+.match-card-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.match-card-detail span {
+  color: #8fa7bc;
+  font-size: 11px;
+}
+
+.match-card-detail strong {
+  color: #edf5ff;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.match-card-result {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.match-card-result > span:first-child {
+  color: #91a9bf;
+  font-size: 12px;
+}
+
+.match-result {
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.match-result-pending {
+  color: #b6c5d8;
+  background: #303b4b;
+}
+
+.match-result-victory {
+  color: #72e1a6;
+  background: #193e35;
+}
+
+.match-result-defeat {
+  color: #ffb8c5;
+  background: #48232d;
+}
+
+.match-result-draw {
+  color: #f7cb73;
+  background: #463821;
+}
+
+.match-card-notes {
+  margin: 0;
+  color: #a9bed1;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.match-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #263a50;
+}
+
+.match-card-edit,
+.match-card-delete {
+  padding: 9px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.match-card-edit {
+  color: #bce5ff;
+  background: #193950;
+  border: 1px solid #306589;
+}
+
+.match-card-edit:hover {
+  background: #245374;
+}
+
+.match-card-delete {
+  color: #ffc1c7;
+  background: #44232c;
+  border: 1px solid #80404e;
+}
+
+.match-card-delete:hover {
+  background: #61303d;
+}
+
+@media (max-width: 650px) {
+  .match-card-header {
+    flex-direction: column;
+  }
+
+  .match-card-details {
+    grid-template-columns: 1fr;
+  }
+
+  .match-card-actions {
+    flex-wrap: wrap;
+  }
+}

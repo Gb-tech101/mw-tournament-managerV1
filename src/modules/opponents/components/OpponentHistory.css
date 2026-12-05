@@ -1,0 +1,162 @@
+
+.opponent-history {
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid rgba(100, 150, 200, 0.25);
+  border-radius: 14px;
+  background: #111b2b;
+  color: #e8eef7;
+}
+
+.opponent-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.opponent-history-header h3 {
+  margin: 0 0 6px;
+}
+
+.opponent-history-header p {
+  margin: 0;
+  color: #a8b8ca;
+}
+
+.opponent-history-close {
+  padding: 9px 15px;
+  border: 1px solid #40516a;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.opponent-history-count {
+  margin: 18px 0;
+  font-weight: 600;
+}
+
+.opponent-history-list {
+  display: grid;
+  gap: 12px;
+}
+
+.opponent-history-item {
+  padding: 16px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+}
+
+.opponent-history-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.opponent-history-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+  color: #a8b8ca;
+  font-size: 13px;
+}
+
+.opponent-history-result {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.result-victory {
+  color: #4ade80;
+  background: rgba(74,222,128,0.12);
+}
+
+.result-defeat {
+  color: #fb7185;
+  background: rgba(251,113,133,0.12);
+}
+
+.result-draw {
+  color: #facc15;
+  background: rgba(250,204,21,0.12);
+}
+
+.result-pending {
+  color: #93c5fd;
+  background: rgba(147,197,253,0.12);
+}
+
+.opponent-history-notes {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.opponent-history-empty {
+  padding: 20px;
+  text-align: center;
+  color: #a8b8ca;
+}
+
+
+/* Filtros del historial */
+
+.opponent-history-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.opponent-history-filters > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.opponent-history-filters label {
+  color: #a8b8ca;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.opponent-history-filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #40516a;
+  border-radius: 8px;
+  background: #172337;
+  color: #e8eef7;
+  font-size: 13px;
+}
+
+.opponent-history-reset {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 9px 14px;
+  border: 1px solid #40516a;
+  border-radius: 8px;
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.opponent-history-reset:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 720px) {
+  .opponent-history-filters {
+    grid-template-columns: 1fr;
+  }
+}

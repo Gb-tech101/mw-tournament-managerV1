@@ -1,0 +1,419 @@
+
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #eaf2fc;
+  background: #09111d;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 800px;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #09111d;
+}
+
+.sidebar {
+  width: 245px;
+  flex-shrink: 0;
+  background: #0e1a2a;
+  border-right: 1px solid #22354b;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 14px;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 8px 34px;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #327eb0;
+  border-radius: 12px;
+  background: #163c59;
+  color: #75caff;
+  font-weight: 800;
+}
+
+.sidebar-brand strong,
+.sidebar-brand span {
+  display: block;
+}
+
+.sidebar-brand strong {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.sidebar-brand span {
+  color: #839bb3;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.sidebar-label,
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  color: #64b8ed;
+  font-weight: 700;
+}
+
+.sidebar-label {
+  padding: 0 13px 15px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #9eb0c4;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-item:hover {
+  background: #192d43;
+  color: white;
+}
+
+.nav-item.active {
+  background: #193c59;
+  border-color: #275d83;
+  color: #91d5ff;
+}
+
+.nav-icon {
+  width: 20px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 10px 0;
+  border-top: 1px solid #22354b;
+  color: #9eb0c4;
+  font-size: 11px;
+}
+
+.sidebar-footer span {
+  display: block;
+  margin-top: 6px;
+  color: #617a94;
+}
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-header {
+  min-height: 100px;
+  padding: 24px 35px;
+  border-bottom: 1px solid #22354b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-eyebrow {
+  color: #6e8ba8;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.app-header h1 {
+  margin: 8px 0 0;
+  font-size: 26px;
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a8bcd0;
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #35c990;
+  border-radius: 50%;
+}
+
+.main-content {
+  padding: 30px 35px;
+  max-width: 1600px;
+}
+
+.welcome-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  border: 1px solid #285476;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #173d5b, #102238);
+}
+
+.welcome-panel h2 {
+  margin: 12px 0;
+  font-size: 23px;
+}
+
+.welcome-panel p {
+  max-width: 570px;
+  color: #b5c9dc;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+.welcome-symbol {
+  font-size: 58px;
+  font-weight: 900;
+  color: #4d9bc7;
+  opacity: 0.45;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.stat-card,
+.panel {
+  background: #111f30;
+  border: 1px solid #263a50;
+  border-radius: 13px;
+}
+
+.stat-card {
+  padding: 22px;
+}
+
+.stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  color: #a5b9ce;
+  font-size: 12px;
+}
+
+.stat-icon {
+  color: #6dc7ff;
+  font-size: 20px;
+}
+
+.stat-card strong {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 32px;
+}
+
+.stat-card small {
+  color: #6e8ba8;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.panel {
+  padding: 23px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-heading h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.panel-heading > span {
+  color: #6387a7;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.empty-state {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.empty-icon {
+  color: #477fa7;
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.empty-state strong {
+  font-size: 13px;
+}
+
+.empty-state p {
+  max-width: 320px;
+  color: #8199b0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.format-list {
+  margin-top: 20px;
+}
+
+.format-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #24364b;
+  font-size: 13px;
+}
+
+.format-row span:last-child {
+  color: #8199b0;
+}
+
+.module-placeholder {
+  min-height: 300px;
+}
+
+.module-placeholder h2 {
+  margin-top: 20px;
+}
+
+.module-placeholder p {
+  color: #91a9bf;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================================
+   DASHBOARD - RESUMEN DE TORNEOS
+========================================= */
+
+.dashboard-tournaments {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dashboard-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.dashboard-recent-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 18px;
+  background: #0b1726;
+  border: 1px solid #263a50;
+  border-radius: 9px;
+}
+
+.dashboard-recent-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.dashboard-recent-info strong {
+  color: #eaf2fc;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-recent-info span {
+  color: #91a9bf;
+  font-size: 12px;
+}
+
+.dashboard-recent-item .tournament-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dashboard-recent-item .tournament-status-active {
+  color: #72e1a6;
+  background: #193e35;
+}
+
+.dashboard-recent-item .tournament-status-pending {
+  color: #f7cb73;
+  background: #463821;
+}
+
+.dashboard-recent-item .tournament-status-finished {
+  color: #b6bfd1;
+  background: #303b4b;
+}
+
+@media (max-width: 600px) {
+  .dashboard-recent-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

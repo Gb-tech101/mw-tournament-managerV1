@@ -1,0 +1,122 @@
+
+.calendar-day {
+  min-height: 125px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.025);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 0.2s ease;
+}
+
+.calendar-day:hover {
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.calendar-day-outside {
+  opacity: 0.38;
+}
+
+.calendar-day-today {
+  border-color: rgba(44, 180, 210, 0.75);
+  background: rgba(44, 180, 210, 0.08);
+}
+
+.calendar-day-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.calendar-day-number {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e5eaf3;
+}
+
+.calendar-day-today .calendar-day-number {
+  color: #43d8f5;
+}
+
+.calendar-day-count {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 6px;
+  background: rgba(44, 180, 210, 0.15);
+  color: #66d9f2;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calendar-day-events {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.calendar-day-event {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid rgba(55, 180, 215, 0.18);
+  border-radius: 6px;
+  background: rgba(44, 150, 190, 0.13);
+  color: #e5f6fb;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  transition: background 0.2s ease;
+}
+
+.calendar-day-event:hover {
+  background: rgba(44, 150, 190, 0.25);
+}
+
+.calendar-day-event:focus-visible {
+  outline: 2px solid #43d8f5;
+  outline-offset: 2px;
+}
+
+.calendar-event-time {
+  font-size: 10px;
+  font-weight: 700;
+  color: #70d9ee;
+}
+
+.calendar-event-teams {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .calendar-day {
+    min-height: 95px;
+    padding: 6px;
+  }
+
+  .calendar-day-event {
+    padding: 5px;
+  }
+
+  .calendar-event-teams {
+    font-size: 10px;
+  }
+}

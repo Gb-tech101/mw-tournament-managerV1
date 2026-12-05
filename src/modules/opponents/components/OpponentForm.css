@@ -1,0 +1,163 @@
+
+.opponent-form-panel {
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.opponent-form-heading {
+  margin-bottom: 24px;
+}
+
+.opponent-form-heading h3 {
+  margin: 8px 0;
+  color: #f1f5fb;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.opponent-form-heading p {
+  margin: 0;
+  color: #9caabe;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.opponent-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.opponent-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.opponent-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.opponent-form-field label {
+  color: #d5dfeb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.opponent-form-field input,
+.opponent-form-field select,
+.opponent-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9px;
+  background: #151e2d;
+  color: #f1f5fb;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.opponent-form-field input:focus,
+.opponent-form-field select:focus,
+.opponent-form-field textarea:focus {
+  border-color: #43c6e4;
+}
+
+.opponent-form-field input::placeholder,
+.opponent-form-field textarea::placeholder {
+  color: #69788e;
+}
+
+.opponent-form-field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.opponent-form-field select {
+  cursor: pointer;
+}
+
+.opponent-form-error {
+  padding: 12px 14px;
+  border: 1px solid rgba(245, 90, 100, 0.35);
+  border-radius: 9px;
+  background: rgba(245, 90, 100, 0.1);
+  color: #ff9da6;
+  font-size: 12px;
+}
+
+.opponent-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 8px;
+}
+
+.opponent-form-cancel,
+.opponent-form-submit {
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.opponent-form-cancel {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.045);
+  color: #e0e8f2;
+}
+
+.opponent-form-cancel:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.opponent-form-submit {
+  border: 1px solid #36b8d5;
+  background: #1789aa;
+  color: #ffffff;
+}
+
+.opponent-form-submit:hover {
+  background: #1ca3c7;
+}
+
+.opponent-form-cancel:focus-visible,
+.opponent-form-submit:focus-visible {
+  outline: 2px solid #43d8f5;
+  outline-offset: 2px;
+}
+
+@media (max-width: 650px) {
+  .opponent-form-panel {
+    padding: 18px;
+  }
+
+  .opponent-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opponent-form-actions {
+    flex-direction: column;
+  }
+
+  .opponent-form-cancel,
+  .opponent-form-submit {
+    width: 100%;
+  }
+}

@@ -1,0 +1,399 @@
+
+.calendar-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+  width: 100%;
+}
+
+.calendar-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.calendar-summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.calendar-summary-item span {
+  color: #a2afc0;
+  font-size: 12px;
+}
+
+.calendar-summary-item strong {
+  color: #f1f5fb;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.calendar-container {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.calendar-weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.calendar-weekdays {
+  margin-bottom: 10px;
+}
+
+.calendar-weekday {
+  padding: 10px 4px;
+  color: #a5b4c7;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.calendar-details {
+  padding: 22px;
+  border: 1px solid rgba(44, 180, 210, 0.3);
+  border-radius: 14px;
+  background: rgba(44, 150, 190, 0.055);
+}
+
+.calendar-details-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.calendar-details-heading h3 {
+  margin: 0;
+  color: #f1f5fb;
+  font-size: 17px;
+}
+
+.calendar-details-close {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #f1f5fb;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.calendar-details-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.calendar-details-content {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.calendar-details-content > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.calendar-details-content span,
+.calendar-details-notes span {
+  color: #99a9bd;
+  font-size: 11px;
+}
+
+.calendar-details-content strong {
+  color: #edf4fc;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.calendar-details-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.calendar-details-notes p {
+  margin: 0;
+  color: #d5e0ed;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 900px) {
+  .calendar-container {
+    overflow-x: auto;
+  }
+
+  .calendar-weekdays,
+  .calendar-grid {
+    min-width: 650px;
+  }
+
+  .calendar-details-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .calendar-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-details-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ==========================================
+   PRÓXIMOS ENFRENTAMIENTOS
+   ========================================== */
+
+.calendar-upcoming {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: #111b2b;
+  color: #e8eef7;
+}
+
+.calendar-upcoming-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.calendar-upcoming-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.calendar-upcoming-header span {
+  font-size: 12px;
+  color: #a8b8ca;
+}
+
+.calendar-upcoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendar-upcoming-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: #172337;
+}
+
+.calendar-upcoming-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 54px;
+  padding: 8px;
+  border-radius: 8px;
+  background: #24344c;
+}
+
+.calendar-upcoming-date strong {
+  font-size: 22px;
+}
+
+.calendar-upcoming-date span {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #a8b8ca;
+}
+
+.calendar-upcoming-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.calendar-upcoming-info strong {
+  font-size: 14px;
+}
+
+.calendar-upcoming-info span {
+  font-size: 12px;
+  color: #a8b8ca;
+}
+
+.calendar-upcoming-time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+.calendar-upcoming-empty {
+  padding: 20px;
+  text-align: center;
+  color: #a8b8ca;
+}
+
+@media (max-width: 600px) {
+  .calendar-upcoming-item {
+    flex-wrap: wrap;
+  }
+
+  .calendar-upcoming-time {
+    margin-left: auto;
+  }
+}
+
+
+/* ==========================================
+   PARTIDOS POR COORDINAR
+   ========================================== */
+
+.calendar-unscheduled {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: #111b2b;
+  color: #e8eef7;
+}
+
+.calendar-unscheduled-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.calendar-unscheduled-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.calendar-unscheduled-header span {
+  color: #a8b8ca;
+  font-size: 12px;
+}
+
+.calendar-unscheduled-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calendar-unscheduled-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: #172337;
+}
+
+.calendar-unscheduled-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.calendar-unscheduled-info strong {
+  font-size: 14px;
+}
+
+.calendar-unscheduled-info span {
+  font-size: 12px;
+  color: #a8b8ca;
+}
+
+.calendar-unscheduled-status {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.calendar-unscheduled-status.status-waiting {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.calendar-unscheduled-status.status-scheduling {
+  color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+}
+
+.calendar-unscheduled-empty {
+  padding: 20px;
+  text-align: center;
+  color: #a8b8ca;
+}
+
+@media (max-width: 600px) {
+  .calendar-unscheduled-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* Navegación hacia el módulo Partidos */
+
+.calendar-go-to-matches {
+  padding: 9px 14px;
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  border-radius: 8px;
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.calendar-go-to-matches:hover {
+  background: rgba(59, 130, 246, 0.28);
+}
+
+.calendar-go-to-matches:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .calendar-go-to-matches {
+    width: 100%;
+  }
+}

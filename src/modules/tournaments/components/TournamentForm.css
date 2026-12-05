@@ -1,0 +1,136 @@
+
+.tournament-form {
+  width: 100%;
+  padding: 28px;
+  background: #111f30;
+  border: 1px solid #263a50;
+  border-radius: 14px;
+  color: #eaf2fc;
+}
+
+.tournament-form-header {
+  margin-bottom: 25px;
+}
+
+.tournament-form-header h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.tournament-form-header p {
+  color: #91a9bf;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.tournament-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tournament-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.tournament-form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.tournament-form-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b9cee1;
+}
+
+.tournament-form-field input,
+.tournament-form-field select,
+.tournament-form-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  background: #0b1726;
+  border: 1px solid #2b435b;
+  border-radius: 8px;
+  color: #eaf2fc;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.tournament-form-field input:focus,
+.tournament-form-field select:focus,
+.tournament-form-field textarea:focus {
+  border-color: #59b9f2;
+}
+
+.tournament-form-field input::placeholder,
+.tournament-form-field textarea::placeholder {
+  color: #69829a;
+}
+
+.tournament-form-field textarea {
+  resize: vertical;
+}
+
+.tournament-form-error {
+  margin-bottom: 20px;
+  padding: 12px 15px;
+  background: #48232d;
+  border: 1px solid #a44a5d;
+  border-radius: 8px;
+  color: #ffb8c5;
+  font-size: 13px;
+}
+
+.tournament-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #263a50;
+}
+
+.tournament-btn-primary,
+.tournament-btn-secondary {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tournament-btn-primary {
+  background: #237bb5;
+  border: 1px solid #3499d5;
+  color: #ffffff;
+}
+
+.tournament-btn-primary:hover {
+  background: #3193d0;
+}
+
+.tournament-btn-secondary {
+  background: #1a2c40;
+  border: 1px solid #344c65;
+  color: #c5d6e6;
+}
+
+.tournament-btn-secondary:hover {
+  background: #263d54;
+}
+
+@media (max-width: 700px) {
+  .tournament-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tournament-form-actions {
+    flex-wrap: wrap;
+  }
+}

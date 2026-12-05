@@ -1,0 +1,137 @@
+
+.matches-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  width: 100%;
+}
+
+.matches-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.matches-page-header h2 {
+  margin: 10px 0;
+  color: #edf5ff;
+  font-size: 26px;
+}
+
+.matches-page-header p {
+  margin: 0;
+  color: #91a9bf;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.matches-create-btn {
+  flex-shrink: 0;
+  padding: 12px 18px;
+  color: #fff;
+  background: #237bb5;
+  border: 1px solid #3499d5;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.matches-create-btn:hover {
+  background: #3193d0;
+}
+
+.matches-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.matches-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+}
+
+.matches-filters input,
+.matches-filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  color: #eaf2fc;
+  background: #0b1726;
+  border: 1px solid #2b435b;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.matches-filters input:focus,
+.matches-filters select:focus {
+  outline: none;
+  border-color: #59b9f2;
+}
+
+.matches-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.matches-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 240px;
+  padding: 30px;
+  text-align: center;
+  color: #91a9bf;
+  background: #111f30;
+  border: 1px dashed #344c65;
+  border-radius: 14px;
+}
+
+.matches-empty-icon {
+  font-size: 38px;
+}
+
+.matches-empty h3 {
+  margin: 0;
+  color: #eaf2fc;
+  font-size: 18px;
+}
+
+.matches-empty p {
+  max-width: 450px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+  .matches-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .matches-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .matches-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .matches-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .matches-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
